@@ -1,8 +1,8 @@
 Welcome to the MarchingCubes wiki!
 
+[General concept](https://github.com/Phyronnaz/MarchingCubes/wiki/General-concept)
 
 TODO:  
-General concept  
 Quick start  
 Basic editing tools  
 Materials  

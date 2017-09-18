@@ -10,8 +10,9 @@ Welcome to the MarchingCubes wiki!
 [Multiplayer](https://github.com/Phyronnaz/MarchingCubes/wiki/Multiplayer)  
 [Custom world generator](https://github.com/Phyronnaz/MarchingCubes/wiki/Custom-world-generators)  
 
-How to help
+## How to help
+I currently need help on implementing custom TCP sockets.
 
-
+## TODO  
 Advanced details on implementation    
 

@@ -10,13 +10,13 @@ TODO:
 * Save/Load
 * VoxelWorld quality settings
 * Multiplayer
-* Custom world generator
+* Custom world generator    
+
+    
 
 
+* Advanced details on implementation    
 
+* How to help    
 
-* Advanced details on implementation
-
-* How to help
-
-* Water
+* Water    

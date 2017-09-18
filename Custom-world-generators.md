@@ -1,3 +1,5 @@
+World generators are spawned in the scene in AVoxelWorld::BeginPlay.
+
 To create a custom world generator, create a C++ subclass of VoxelWorldGenerator.
 
 You then have 3 methods to implement:
@@ -14,34 +16,40 @@ Ints X, Y and Z are obviously the current position. What you need to return is t
 
 **Warning:** Be sure to do only thread safe stuff, and don't do random thing: if GetDefaultValue change over time, game will crash
 
-Example: SphereWorldGenerator
+_Example:_ SphereWorldGenerator
 
 ```
-// Distance to the center
-float Distance = FVector(X, Y, Z).Size();
+float ASphereWorldGenerator::GetDefaultValue(int X, int Y, int Z)
+{
+    // Distance to the center
+    float Distance = FVector(X, Y, Z).Size();
 
-// Alpha = -1 inside the sphere, 1 outside and an interpolated value on intersection
-float Alpha = FMath::Clamp(Distance - LocalRadius, -2.f, 2.f) / 2;
+    // Alpha = -1 inside the sphere, 1 outside and an interpolated value on intersection
+    float Alpha = FMath::Clamp(Distance - LocalRadius, -2.f, 2.f) / 2;
 
-// Multiply by custom ValueMultiplier (allows for rocks harder to mine)
-Alpha *= ValueMultiplier;
+    // Multiply by custom ValueMultiplier (allows for rocks harder to mine)
+    Alpha *= ValueMultiplier;
 
-return Alpha * (InverseOutsideInside ? -1 : 1);
+    return Alpha * (InverseOutsideInside ? -1 : 1);
+}
 ```
 
 ## GetDefaultColor(int X, int Y, int Z)
 What you need to return is the FColor at position (X, Y, Z).
 To do so use the `FVoxelMaterial` struct.
 
-Example: FlatWorldGenerator
+_Example:_ FlatWorldGenerator
 ```
-for (auto Layer : TerrainLayers)
+FColor AFlatWorldGenerator::GetDefaultColor(int X, int Y, int Z)
 {
+    for (auto Layer : TerrainLayers)
+    {
 	if (Layer.Start <= Z && Z < Layer.Start + Layer.Height)
 	{
 		// if we are in this layer
 		return FVoxelMaterial(Layer.Material1, Layer.Material2, Layer.Alpha).ToFColor();
 	}
+    }
+    return FVoxelMaterial(DefaultMaterial1, DefaultMaterial2, DefaultAlpha).ToFColor();
 }
-return FVoxelMaterial(DefaultMaterial1, DefaultMaterial2, DefaultAlpha).ToFColor();
 ```

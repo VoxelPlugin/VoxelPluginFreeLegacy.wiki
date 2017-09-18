@@ -8,14 +8,10 @@ Welcome to the MarchingCubes wiki!
 [Save and load](https://github.com/Phyronnaz/MarchingCubes/wiki/Save-and-load)  
 [LOD Settings](https://github.com/Phyronnaz/MarchingCubes/wiki/VoxelWorld-quality-settings)  
 [Multiplayer](https://github.com/Phyronnaz/MarchingCubes/wiki/Multiplayer)  
+[Custom world generator](https://github.com/Phyronnaz/MarchingCubes/wiki/Custom-world-generators)  
 
-TODO:  
-Custom world generator    
-
+How to help
 
 
 Advanced details on implementation    
 
-How to help    
-
-Water    

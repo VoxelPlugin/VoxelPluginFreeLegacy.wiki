@@ -11,8 +11,7 @@ TODO:
 * VoxelWorld quality settings
 * Multiplayer
 * Custom world generator    
-
-    
+*
 
 
 * Advanced details on implementation    

@@ -3,11 +3,8 @@ Welcome to the MarchingCubes wiki!
 
 TODO:
 General concept  
-
 Quick start  
-
 Basic editing tools  
-
 Materials  
 Importers (Landscape & mesh)  
 Save/Load  

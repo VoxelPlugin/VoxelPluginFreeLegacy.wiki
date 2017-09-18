@@ -33,3 +33,6 @@ The terrain is just thousands of cubes. With the default flat world generator, p
 The projection tool is quite simple: it simply finds points that are intersecting with it, and increase (or decrease) value of these points.
 
 To edit the terrain you just need to find the positions of the points you want to change, and modify their values.
+
+### How to make parts of the terrain harder to mine
+Simply set the value of these parts higher than 1.

@@ -2,29 +2,18 @@ Welcome to the MarchingCubes wiki!
 
 
 TODO:
-General concept
+* General concept
+* Quick start
+* Basic editing tools
+* Materials
+* Importers (Landscape & mesh)
+* Save/Load
+* VoxelWorld quality settings
+* Multiplayer
+* Custom world generator
 
-Quick start
+* Advanced details on implementation
 
-Basic editing tools
+* How to help
 
-Materials
-
-Importers (Landscape & mesh)
-
-Save/Load
-
-VoxelWorld quality settings
-
-Multiplayer
-
-Custom world generator
-
-
-
-
-Advanced details on implementation
-
-How to help
-
-Water
+* Water

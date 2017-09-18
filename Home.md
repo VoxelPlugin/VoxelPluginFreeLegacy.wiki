@@ -1,9 +1,9 @@
 Welcome to the MarchingCubes wiki!
 
-[General concept](https://github.com/Phyronnaz/MarchingCubes/wiki/General-concept)
+[General concept](https://github.com/Phyronnaz/MarchingCubes/wiki/General-concept)  
+[Quick start](https://github.com/Phyronnaz/MarchingCubes/wiki/Quick-start)
 
 TODO:  
-Quick start  
 Basic editing tools  
 Materials  
 Importers (Landscape & mesh)  

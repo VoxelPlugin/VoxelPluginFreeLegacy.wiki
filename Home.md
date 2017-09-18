@@ -1,7 +1,7 @@
 Welcome to the MarchingCubes wiki!
 
 
-TODO:
+TODO:  
 General concept  
 Quick start  
 Basic editing tools  

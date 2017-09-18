@@ -7,9 +7,9 @@ Welcome to the MarchingCubes wiki!
 [Importer](https://github.com/Phyronnaz/MarchingCubes/wiki/Importers)  
 [Save and load](https://github.com/Phyronnaz/MarchingCubes/wiki/Save-and-load)  
 [LOD Settings](https://github.com/Phyronnaz/MarchingCubes/wiki/VoxelWorld-quality-settings)  
+[Multiplayer](https://github.com/Phyronnaz/MarchingCubes/wiki/Multiplayer)  
 
 TODO:  
-Multiplayer  
 Custom world generator    
 
 

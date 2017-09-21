@@ -15,7 +15,8 @@ needed assets to your project
 Once you have installed the plugin, you can add a VoxelWorld actor to your scene.
 To do so simply search for the "Voxel World" class in the Modes tab (on the left), and drag it into your scene.
 You can then play, and the voxel world should appear.
-In order to get LOD, your character must have a `VoxelInvoker` component.
+
+Your character must have a `VoxelInvoker` component to have the right LODs.
 
 ## Plugin does not compile
 * Install [Visual studio 2017](https://docs.unrealengine.com/latest/INT/Programming/Development/VisualStudioSetup/) (not working with 2015)

@@ -9,7 +9,7 @@
 ## Install the content
 Content is required to use materials. To use it simply download the repo and
 [migrate](https://docs.unrealengine.com/latest/INT/Engine/Content/Browser/UserGuide/Migrate/)
-needed assets to your project
+needed assets to your project (all you should need is the VoxelMaterial folder and eventually VoxelPlayerController)
 
 ## Quick start
 Once you have installed the plugin, you can add a VoxelWorld actor to your scene.

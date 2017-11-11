@@ -1,8 +1,9 @@
 ## Install the plugin
-**Requires UE 4.17.X**
+**Requires UE 4.17 or 4.18**  
 **Requires a C++ Project. If you have a blueprint one, please add a C++ class before this**
 * Create a `Plugins` folder in your game directory
-* Download [https://github.com/Phyronnaz/Voxel](https://github.com/Phyronnaz/Voxel) and extract it in the `Plugins` folder
+* 4.17: Download [https://github.com/Phyronnaz/Voxel](https://github.com/Phyronnaz/Voxel) and extract it in the `Plugins` folder
+* 4.18: Download [https://github.com/Phyronnaz/Voxel/tree/4.18](https://github.com/Phyronnaz/Voxel/tree/4.18) and extract it in the `Plugins` folder
 * You should have `MyProject/Plugins/Voxel/Voxel.uplugin` (or `MyProject/Plugins/Voxel-master/Voxel.uplugin`)
 * Regenerate the project files (right click on .uproject)
 * A .sln should have been created. If not, check your Visual Studio install

@@ -1,7 +1,7 @@
 Welcome to the MarchingCubes wiki!
 
-[General concept](https://github.com/Phyronnaz/MarchingCubes/wiki/General-concept)  
 [Install Guide](https://github.com/Phyronnaz/MarchingCubes/wiki/Install-guide)  
+[General concept](https://github.com/Phyronnaz/MarchingCubes/wiki/General-concept)  
 [Basic editing tools](https://github.com/Phyronnaz/MarchingCubes/wiki/Basic-editing-tools)  
 [Materials](https://github.com/Phyronnaz/MarchingCubes/wiki/Materials)  
 [Importer](https://github.com/Phyronnaz/MarchingCubes/wiki/Importers)  

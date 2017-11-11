@@ -15,7 +15,7 @@ To do so simply search for the "Voxel World" class in the Modes tab (on the left
 You can then play, and the voxel world should appear.
 To add a material: check "Show plugin content" in the Content browser, and set the material of the VoxelWorld to `M_Colors_VoxelMaterial`
 
-Your character must have a `VoxelInvoker` component to have the right LODs.
+**Your character must have a `VoxelInvoker` component to have the right LODs.**
 
 ## Plugin does not compile or Unreal does not create .sln
 * Install [Visual studio 2017](https://docs.unrealengine.com/latest/INT/Programming/Development/VisualStudioSetup/) (may not work with 2015). Make sure you have everything (Windows 8.1 SDK ...).

@@ -1,4 +1,4 @@
-This plugin include lazy loading/saving functionalities.
+This plugin include loading/saving functionalities.
 
 For an example see the VoxelUI Graph and the SaveExample BP.
 

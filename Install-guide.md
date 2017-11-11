@@ -1,4 +1,5 @@
 ## Install the plugin
+**Requires UE 4.17.X**
 **Requires a C++ Project. If you have a blueprint one, please add a C++ class before this**
 * Create a `Plugins` folder in your game directory
 * Download [https://github.com/Phyronnaz/Voxel](https://github.com/Phyronnaz/Voxel) and extract it in the `Plugins` folder
@@ -8,6 +9,8 @@
 * Open the .sln and build from Visual Studio
 * If C++: add `"Voxel"` as public dependency in `MyProject.Build.cs`  
 (should be `PublicDependencyModuleNames.AddRange(new string[] { "Core", "CoreUObject", "Engine", "InputCore", "Voxel" });`)
+
+## [Install Tutorial](https://www.youtube.com/watch?v=P17dQtaHxX0)
 
 ## Quick start
 Once you have installed the plugin, you can add a VoxelWorld actor to your scene.

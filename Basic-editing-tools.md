@@ -13,8 +13,8 @@ Modify the world by raycasting in a circle shape from given position. Can be use
 ## Smooth value
 Allows to smooth voxels. Not working very well for now.
 
-## ImportMesh
-Not working
+## Import Asset
+Import a VoxelAsset into the World.
 
 ## GetVoxelWorld
 Find the voxel world given a world position & direction. Those are given by GetMouseWorldPositionAndDirection.

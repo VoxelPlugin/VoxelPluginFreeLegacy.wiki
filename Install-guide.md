@@ -27,3 +27,6 @@ To add a material: check "Show plugin content" in the Content browser, and set t
 
 ## Error C4800
 You can either fix all the errors manually (`Variable` -> `(Variable != 0)`), or remove VS 2015 and install VS 2017.
+
+## Example project
+Download this repo and add to it the Open World Demo Collection.

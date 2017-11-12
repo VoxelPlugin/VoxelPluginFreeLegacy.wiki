@@ -24,3 +24,6 @@ To add a material: check "Show plugin content" in the Content browser, and set t
 ## Plugin does not compile or Unreal does not create .sln
 * Install [Visual studio 2017](https://docs.unrealengine.com/latest/INT/Programming/Development/VisualStudioSetup/) (may not work with 2015). Make sure you have everything (Windows 8.1 SDK ...).
 * If it does not work create an [issue](https://github.com/Phyronnaz/MarchingCubes/issues)
+
+## Error C4800
+You can either fix all the errors manually (`Variable` -> `(Variable != 0)`), or remove VS 2015 and install VS 2017.

@@ -1,13 +1,9 @@
 ## Install the plugin
 **Requires UE 4.17 or 4.18**  
-**Requires a C++ Project. If you have a blueprint one, please add a C++ class before this**
 * Create a `Plugins` folder in your game directory
-* 4.17: Download [https://github.com/Phyronnaz/Voxel](https://github.com/Phyronnaz/Voxel) and extract it in the `Plugins` folder
-* 4.18: Download [https://github.com/Phyronnaz/Voxel/tree/4.18](https://github.com/Phyronnaz/Voxel/tree/4.18) and extract it in the `Plugins` folder
-* You should have `MyProject/Plugins/Voxel/Voxel.uplugin` (or `MyProject/Plugins/Voxel-master/Voxel.uplugin`)
-* Regenerate the project files (right click on .uproject)
-* A .sln should have been created. If not, check your Visual Studio install
-* Open the .sln and build from Visual Studio
+* 4.17: Download the latest [Release](https://github.com/Phyronnaz/Voxel/releases) and extract it in the `Plugins` folder
+* 4.18: TBD
+* You should have `MyProject/Plugins/Voxel/Voxel.uplugin`
 * If C++: add `"Voxel"` as public dependency in `MyProject.Build.cs`  
 (should be `PublicDependencyModuleNames.AddRange(new string[] { "Core", "CoreUObject", "Engine", "InputCore", "Voxel" });`)
 
@@ -29,4 +25,5 @@ To add a material: check "Show plugin content" in the Content browser, and set t
 You can either fix all the errors manually (`Variable` -> `(Variable != 0)`), or remove VS 2015 and install VS 2017.
 
 ## Example project
-Download this repo and add to it the Open World Demo Collection.
+[With KiteDemo Assets (7.6 GB)](https://drive.google.com/open?id=1SJ5kVcH2lPlaB3QuXo32xIvgd-bm3Vwo)
+[Without (900 MB)](https://drive.google.com/open?id=1mvw8ubo0baxTSuaek8zZoujcW2F3oIus)

@@ -7,7 +7,7 @@
 * If C++: add `"Voxel"` as public dependency in `MyProject.Build.cs`  
 (should be `PublicDependencyModuleNames.AddRange(new string[] { "Core", "CoreUObject", "Engine", "InputCore", "Voxel" });`)
 
-## [Install Tutorial](https://www.youtube.com/watch?v=P17dQtaHxX0)
+## [Install Tutorial](https://www.youtube.com/watch?v=P17dQtaHxX0) (old)
 
 ## Quick start
 Once you have installed the plugin, you can add a VoxelWorld actor to your scene.

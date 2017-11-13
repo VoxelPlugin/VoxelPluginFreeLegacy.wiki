@@ -17,13 +17,14 @@ To add a material: check "Show plugin content" in the Content browser, and set t
 
 **Your character must have a `VoxelInvoker` component to have the right LODs.**
 
+## Example project
+[With KiteDemo Assets (7.6 GB)](https://drive.google.com/open?id=1SJ5kVcH2lPlaB3QuXo32xIvgd-bm3Vwo)
+
+[Without (900 MB)](https://drive.google.com/open?id=1mvw8ubo0baxTSuaek8zZoujcW2F3oIus)
+
 ## Plugin does not compile or Unreal does not create .sln
 * Install [Visual studio 2017](https://docs.unrealengine.com/latest/INT/Programming/Development/VisualStudioSetup/) (may not work with 2015). Make sure you have everything (Windows 8.1 SDK ...).
 * If it does not work create an [issue](https://github.com/Phyronnaz/MarchingCubes/issues)
 
 ## Error C4800
 You can either fix all the errors manually (`Variable` -> `(Variable != 0)`), or remove VS 2015 and install VS 2017.
-
-## Example project
-[With KiteDemo Assets (7.6 GB)](https://drive.google.com/open?id=1SJ5kVcH2lPlaB3QuXo32xIvgd-bm3Vwo)
-[Without (900 MB)](https://drive.google.com/open?id=1mvw8ubo0baxTSuaek8zZoujcW2F3oIus)

@@ -18,7 +18,7 @@ To add a material: check "Show plugin content" in the Content browser, and set t
 **Your character must have a `VoxelInvoker` component to have the right LODs.**
 
 ## Example project
-[With KiteDemo Assets (7.6 GB)](https://drive.google.com/open?id=1SJ5kVcH2lPlaB3QuXo32xIvgd-bm3Vwo)
+[With Open World Demo Collection Assets (7.6 GB)](https://drive.google.com/open?id=1SJ5kVcH2lPlaB3QuXo32xIvgd-bm3Vwo)
 
 [Without (900 MB)](https://drive.google.com/open?id=1mvw8ubo0baxTSuaek8zZoujcW2F3oIus)
 

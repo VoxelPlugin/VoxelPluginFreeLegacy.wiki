@@ -1,8 +1,7 @@
 ## Install the plugin
 **Requires UE 4.17 or 4.18**  
 * Create a `Plugins` folder in your game directory
-* 4.17: Download the latest [Release](https://github.com/Phyronnaz/Voxel/releases) and extract it in the `Plugins` folder
-* 4.18: TBD
+* Download the latest [Release](https://github.com/Phyronnaz/Voxel/releases) for your UE version and extract it in the `Plugins` folder
 * You should have `MyProject/Plugins/Voxel/Voxel.uplugin`
 * If C++: add `"Voxel"` as public dependency in `MyProject.Build.cs`  
 (should be `PublicDependencyModuleNames.AddRange(new string[] { "Core", "CoreUObject", "Engine", "InputCore", "Voxel" });`)

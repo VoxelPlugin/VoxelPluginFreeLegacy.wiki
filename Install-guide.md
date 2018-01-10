@@ -24,4 +24,4 @@ TODO
 * If it does not work create an [issue](https://github.com/Phyronnaz/MarchingCubes/issues)
 
 ## Error C4800
-You can either fix all the errors manually (`Variable` -> `(Variable != 0)`), or remove VS 2015 and install VS 2017.
+You can either fix all the errors manually by adding `#pragma warning( disable : 4800 )` at the beginning of the files with errors, or remove VS 2015 and install VS 2017.
